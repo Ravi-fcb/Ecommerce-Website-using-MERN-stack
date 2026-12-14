@@ -600,11 +600,6 @@ Potential improvements for future versions include:
 
 ---
 
-## 📄 License
-
-This project is available under the MIT License. See the [LICENSE](./LICENSE) file if one is included in the repository.
-
----
 
 <p align="center">
   <strong>NexCart – Simplifying Online Shopping Through Technology.</strong>
